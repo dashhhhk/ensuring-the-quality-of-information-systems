@@ -1,0 +1,12 @@
+<suite name="Suite1" verbose="1">
+    <test name="positive">
+        <groups>
+            <run>
+                <include name="positive"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="org.example"/>
+        </packages>
+    </test>
+</suite>

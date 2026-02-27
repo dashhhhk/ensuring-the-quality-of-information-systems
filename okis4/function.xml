@@ -1,0 +1,13 @@
+
+<suite name="Suite2" verbose="2">
+    <test name="Function">
+        <groups>
+            <run>
+                <include name="func"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="org.example"/>
+        </packages>
+    </test>
+</suite>
